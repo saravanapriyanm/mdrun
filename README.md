@@ -3,9 +3,10 @@
 Runnable markdown in the terminal. Step through a `.md` file's code blocks, run them in a
 [cmux](https://cmux.com) split that keeps its shell state, and edit them inline.
 
-[![mdrun demo](demo/poster.png)](demo/demo.mp4)
 
-*Click the image to watch the 30-second demo.*
+https://github.com/user-attachments/assets/ddbef88c-861b-41a2-a544-3f1f9d2026ba
+
+
 
 ## Why
 
