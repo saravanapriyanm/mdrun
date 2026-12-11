@@ -4,7 +4,11 @@ Runnable markdown in the terminal. Step through a `.md` file's code blocks, run 
 [cmux](https://cmux.com) split that keeps its shell state, and edit them inline.
 
 
-https://github.com/user-attachments/assets/ddbef88c-861b-41a2-a544-3f1f9d2026ba
+
+
+https://github.com/user-attachments/assets/a927f148-1896-4a78-b500-def10ae7614a
+
+
 
 
 
